@@ -1,0 +1,5 @@
+score1 = int(input(""))
+score2 = int(input(""))
+totalScore = (score1+score2)
+print(totalScore)
+print("pass" if totalScore >= 50 else "fail")
